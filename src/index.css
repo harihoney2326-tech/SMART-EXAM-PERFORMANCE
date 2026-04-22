@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Purple variables */
+    --color-primary-50: #f5f3ff;
+    --color-primary-100: #ede9fe;
+    --color-primary-200: #ddd6fe;
+    --color-primary-300: #c4b5fd;
+    --color-primary-400: #a78bfa;
+    --color-primary-500: #8b5cf6;
+    --color-primary-600: #7c3aed;
+    --color-primary-700: #6d28d9;
+    --color-primary-800: #5b21b6;
+    --color-primary-900: #4c1d95;
+
+    /* Accent Green variables */
+    --color-accent-400: #34d399;
+    --color-accent-500: #10b981;
+    --color-accent-600: #059669;
+
+    /* Light Theme */
+    --color-background: #f8fafc;
+    --color-surface: #ffffff;
+    --color-text-main: #0f172a;
+    --color-text-muted: #64748b;
+    --color-border: #e2e8f0;
+  }
+
+  .dark {
+    /* Set dark mode variables */
+    --color-background: #0f172a;
+    --color-surface: #1e293b;
+    --color-text-main: #f8fafc;
+    --color-text-muted: #94a3b8;
+    --color-border: #334155;
+  }
+
+  body {
+    @apply antialiased font-sans transition-colors duration-200 text-white;
+    background-color: #0B2A36;
+    min-height: 100vh;
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply text-white font-medium py-2 px-4 shadow-sm hover:scale-105 transition-all duration-300;
+    background: linear-gradient(135deg, #38bdf8, #3b82f6);
+    box-shadow: 0 0 15px #3b82f6;
+    border-radius: 10px;
+    border: none;
+  }
+
+  .btn-primary:hover {
+    box-shadow: 0 0 25px #38bdf8;
+  }
+  .btn-accent {
+    @apply bg-accent-500 text-white font-medium py-2 px-4 rounded-lg shadow-sm hover:bg-accent-600 transition duration-200;
+  }
+  .card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    padding: 24px;
+    border: 1px solid rgba(255,255,255,0.1);
+  }
+  
+  .bg-surface, .bg-background {
+    background-color: transparent !important;
+  }
+}
